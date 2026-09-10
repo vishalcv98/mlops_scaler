@@ -17,3 +17,17 @@ __pycache__/
 # OS / editor
 .DS_Store
 Thumbs.db
+
+# MLflow experiment tracking (model_tracking/)
+mlflow.db
+mlflow38.db
+mlruns/
+mlartifacts/
+residual_plot.png
+
+# Simulated daily drift-check batches (model_tracking/drift_detection.ipynb)
+*_cars_24_price.csv
+
+# Retrained drift models are ~169 MB, over GitHub's 100 MB limit
+# (the baseline models/xgb_car_price_model.pkl stays tracked)
+models/[0-9][0-9][0-9][0-9][0-9][0-9]_*.pkl

@@ -4,6 +4,10 @@ on:
   push:
     branches:
       - main
+    paths-ignore:
+      - '**/*.ipynb'
+      - 'model_tracking/**'
+      - '**/*.md'
 
 jobs:
   test-model:

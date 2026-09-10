@@ -4,6 +4,11 @@ pandas
 scikit-learn
 xgboost
 
+# Experiment tracking (model_tracking/model_experiment_tracking.ipynb)
+mlflow
+matplotlib
+psutil
+
 # Streamlit apps
 streamlit
 
